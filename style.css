@@ -1,0 +1,579 @@
+/* --- GLOBAL MURAL DESIGN SYSTEM --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Impact', 'Arial Black', 'Segoe UI', sans-serif;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+:root {
+    /* Colors taken directly from the storefront mural in thumbnail.jpg */
+    --mural-purple: #3a1c5c;
+    --mural-teal: #004d40;
+    --mural-yellow: #ffb300;
+    --mural-pink: #d81b60;
+    --text-dark: #111111;
+    --text-light: #555555;
+    --max-width: 1200px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- RESPONSIVE HAMBURGER NAVIGATION --- */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 55px;
+    width: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.logo-text {
+    font-family: 'Impact', sans-serif;
+    font-size: 1.6rem;
+    font-weight: normal;
+    color: var(--mural-purple);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--text-dark);
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--mural-pink);
+}
+
+/* Mobile Hamburger Style */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--mural-purple);
+    transition: all 0.3s ease;
+}
+
+/* Mobile View Breakpoint */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+/* --- STORE MURAL HERO SECTION --- */
+.hero {
+    background: linear-gradient(135deg, var(--mural-purple) 0%, #1e0b36 100%);
+    color: #ffffff;
+    padding: 60px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.mural-tag {
+    background-color: var(--mural-yellow);
+    color: var(--text-dark);
+    padding: 5px 12px;
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-family: 'Impact', sans-serif;
+    font-size: 3.2rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.85;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    border-radius: 4px;
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-mural {
+    background-color: var(--mural-yellow);
+    color: var(--text-dark);
+}
+
+.btn-mural:hover {
+    transform: scale(1.03);
+    background-color: #e5a100;
+}
+
+.hero-main-img {
+    border-radius: 8px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+
+/* --- CARDS & CATEGORIES (Inspired by Graffiti Blocks) --- */
+.categories {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section-tag {
+    color: var(--mural-pink);
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.section-title {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: var(--mural-purple);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.category-card {
+    border-radius: 8px;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 230px;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-purple { background-color: var(--mural-purple); }
+.card-teal { background-color: var(--mural-teal); }
+.card-yellow { background-color: #e6a100; }
+
+.category-card h3 {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.card-subtext {
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.category-placeholder-icon {
+    font-size: 3.5rem;
+}
+
+/* --- BANNER --- */
+.delivery-banner {
+    background-color: var(--mural-teal);
+    color: #ffffff;
+    padding: 45px 0;
+}
+
+.delivery-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .delivery-container {
+        flex-direction: row;
+        text-align: left;
+    }
+}
+
+.delivery-text h2 {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+.delivery-badges {
+    display: flex;
+    gap: 15px;
+}
+
+.badge-mock {
+    background-color: var(--mural-yellow);
+    color: var(--text-dark);
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    border-radius: 4px;
+}
+
+/* --- SHOWCASE GRID --- */
+.showcase-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+@media (min-width: 768px) {
+    .showcase-grid {
+        grid-template-columns: 1fr 1.3fr;
+    }
+}
+
+.menu-cta-card {
+    background-image: linear-gradient(rgba(58, 28, 92, 0.9), rgba(30, 11, 54, 0.9)), url('thumbnail.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 380px;
+}
+
+.menu-cta-card h3 {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.btn-accent {
+    background-color: var(--mural-pink);
+    color: white;
+    text-align: center;
+}
+
+.products-list-wrapper h3 {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    color: var(--mural-purple);
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.product-img-placeholder {
+    width: 65px;
+    height: 65px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+
+.product-details h4 {
+    font-size: 1.05rem;
+}
+
+.cat-tag {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--mural-pink);
+    font-weight: 700;
+}
+
+.stars {
+    color: #ffb300;
+    margin-top: 2px;
+}
+
+/* --- COUNTDOWN BANNER --- */
+.promo-banner {
+    background-color: #f7f3fc;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.countdown-box {
+    background: #ffffff;
+    border: 2px solid var(--mural-purple);
+    padding: 15px;
+    border-radius: 6px;
+    min-width: 80px;
+}
+
+.countdown-box .num {
+    font-family: 'Impact', sans-serif;
+    font-size: 2rem;
+    color: var(--mural-purple);
+    display: block;
+}
+
+.countdown-box .label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: var(--text-light);
+}
+
+/* --- REVIEWS --- */
+.reviews {
+    padding: 60px 0;
+    background-color: #fafafa;
+    text-align: center;
+}
+
+.reviews-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.review-item {
+    display: none;
+    animation: slideIn 0.4s ease-in-out;
+}
+
+.review-item.active {
+    display: block;
+}
+
+.big-stars {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.review-text {
+    font-size: 1.25rem;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.review-author {
+    font-weight: bold;
+    color: var(--mural-purple);
+}
+
+.review-nav-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    background-color: #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.nav-dot.active {
+    background-color: var(--mural-purple);
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* --- URBAN FOOTER --- */
+footer {
+    background-color: #150926;
+    color: #ffffff;
+    padding: 60px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand .logo-text {
+    color: #ffffff;
+}
+
+.footer-brand p {
+    margin-top: 15px;
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+.footer-column h4 {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: var(--mural-yellow);
+    letter-spacing: 0.5px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.faded-text {
+    opacity: 0.8;
+}
+
+.bold-text {
+    font-weight: bold;
+    color: var(--mural-yellow);
+}
+
+.Highlight-hours {
+    background: var(--mural-pink);
+    display: inline-block;
+    padding: 4px 10px;
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    border-radius: 2px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    text-align: center;
+    opacity: 0.5;
+    font-size: 0.8rem;
+}

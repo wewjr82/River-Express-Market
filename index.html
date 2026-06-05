@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>River Express Market - International Grocery & New York Style Deli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION SECTION -->
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="images.png" alt="River Express Market Logo" class="logo-img">
+                <span class="logo-text">River Express</span>
+            </div>
+            
+            <!-- Mobile Hamburger Button -->
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Store Offerings</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Inspired by Storefront Mural) -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="mural-tag">Welcome to River Express</span>
+                <h1>Where Neighborhood Convenience Meets Flavor</h1>
+                <p>Bringing vibrant international groceries, daily essentials, and New York style pizza & deli options straight to the Portsmouth community. Open 24 hours a day to serve you whenever you need us!</p>
+                <div class="hero-buttons">
+                    <a href="tel:7577997152" class="btn btn-mural">Call Us: (757) 799-7152</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="thumbnail.jpg" alt="River Express Market Storefront Mural" class="hero-main-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- STORE FEATURES SECTION -->
+    <section class="categories" id="products">
+        <div class="container">
+            <span class="section-tag">What We Offer</span>
+            <h2 class="section-title">Popular inside River Express Market</h2>
+            
+            <div class="category-grid">
+                <div class="category-card card-purple">
+                    <div class="category-placeholder-icon">🍕</div>
+                    <div>
+                        <h3>Deli & Pizza</h3>
+                        <p class="card-subtext">New York style favorites</p>
+                    </div>
+                </div>
+                <div class="category-card card-teal">
+                    <div class="category-placeholder-icon">📦</div>
+                    <div>
+                        <h3>International Groceries</h3>
+                        <p class="card-subtext">Spanish & global imports</p>
+                    </div>
+                </div>
+                <div class="category-card card-yellow">
+                    <div class="category-placeholder-icon">🍎</div>
+                    <div>
+                        <h3>Fresh Produce & Snacks</h3>
+                        <p class="card-subtext">Everyday household essentials</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 24-HOUR CONVENIENCE BANNER -->
+    <section class="delivery-banner">
+        <div class="container delivery-container">
+            <div class="delivery-text">
+                <h2>Always Open. We Deliver!</h2>
+                <p>Rain or shine, day or night, browse our massive selection of items or call ahead for quick pickup and delivery.</p>
+            </div>
+            <div class="delivery-badges">
+                <div class="badge-mock">Open 24 Hours</div>
+                <div class="badge-mock">Deli & Grocery</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOWCASE SECTION -->
+    <section class="container" id="about">
+        <div class="showcase-grid">
+            <div class="menu-cta-card">
+                <div>
+                    <h3>Check Our Menu & Aisles!</h3>
+                    <p class="menu-cta-desc">Step past our famous street art mural and check out our fully stocked shelves, fresh options, and friendly neighborhood service.</p>
+                </div>
+                <a href="tel:7577997152" class="btn btn-accent">Call to Order Now</a>
+            </div>
+            
+            <div class="products-list-wrapper">
+                <h3>Top Selling Neighborhood Essentials</h3>
+                
+                <div class="product-item">
+                    <div class="product-img-placeholder">🪵</div>
+                    <div class="product-details">
+                        <span class="cat-tag">Household</span>
+                        <h4>Premium Firewood Bundles</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img-placeholder">🥤</div>
+                    <div class="product-details">
+                        <span class="cat-tag">Drinks & Snacks</span>
+                        <h4>Ice Cold Beverages & International Treats</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img-placeholder">🥛</div>
+                    <div class="product-details">
+                        <span class="cat-tag">Dairy</span>
+                        <h4>Fresh Milk, Eggs & Dairy Essentials</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMO COUNTDOWN BANNER -->
+    <section class="promo-banner">
+        <div class="container">
+            <h2>Grab the Best Offers This Week!</h2>
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span class="num" id="days">06</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="num" id="hours">23</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="num" id="minutes">59</span>
+                    <span class="label">Mins</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="num" id="seconds">08</span>
+                    <span class="label">Secs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <span class="section-tag">Reviews</span>
+            <h2 class="section-title">What the Neighborhood Says</h2>
+            
+            <div class="reviews-container">
+                <div class="review-slider">
+                    <div class="review-item active">
+                        <div class="stars big-stars">★★★★★</div>
+                        <p class="review-text">"Wide variety of products for the local neighborhood, all around a great store."</p>
+                        <p class="review-author">— Storii Book</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="stars big-stars">★★★★★</div>
+                        <p class="review-text">"If you're in the area, I highly recommend checking it out."</p>
+                        <p class="review-author">— Zack Marks</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="stars big-stars">★★★★★</div>
+                        <p class="review-text">"Very convenient for the whole neighbourhood."</p>
+                        <p class="review-author">— Abubaker Aziz</p>
+                    </div>
+                </div>
+                
+                <div class="review-nav-dots">
+                    <span class="nav-dot active" onclick="currentReview(0)"></span>
+                    <span class="nav-dot" onclick="currentReview(1)"></span>
+                    <span class="nav-dot" onclick="currentReview(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo-area brand-margin">
+                    <img src="images.png" alt="River Express Market Logo" class="logo-img">
+                    <span class="logo-text">River Express</span>
+                </div>
+                <p>River Express Market is a neighborhood convenience and international grocery store proudly serving the Portsmouth, VA community with quality food, essentials, and 24-hour availability.</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Our Location</h4>
+                <ul>
+                    <li class="bold-text">Address:</li>
+                    <li class="faded-text">2610 Elliot Ave</li>
+                    <li class="faded-text">Portsmouth, VA 23702</li>
+                    <li class="faded-text"><small style="opacity: 0.7;">(Off Deep Creek Blvd)</small></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Get In Touch</h4>
+                <ul>
+                    <li class="bold-text">Phone Support:</li>
+                    <li class="faded-text link-margin"><a href="tel:7577997152">(757) 799-7152</a></li>
+                    <li class="bold-text">Store Hours:</li>
+                    <li class="faded-text Highlight-hours">Open 24 Hours / 7 Days</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 River Express Market. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
